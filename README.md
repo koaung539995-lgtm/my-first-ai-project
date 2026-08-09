@@ -1,2 +1,2 @@
-# my-first-ai-project
-My first AI project
+# ai-automation-portfolio
+My AI Automation and Software Development Portfolio
